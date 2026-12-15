@@ -64,7 +64,7 @@
     "zod": "^3.25.76 || ^4.1.8"
   },
   "devDependencies": {
-    "@ai-sdk/openai-compatible": "3.0.100",
+    "@ai-sdk/openai-compatible": "3.0.105",
     "@types/node": "22.20.7",
     "ai": "7.1.1",
     "typescript": "7.0.2",
